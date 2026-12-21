@@ -1,6 +1,6 @@
 cask "gesture-control" do
-  version "0.5.0"
-  sha256 "e4b814793e80202992f7f42da2b47471bee7dc31981838ebd8df4f0d0992d9b7"
+  version "0.5.1"
+  sha256 "751584159b75429b18e64fb8350361ad283f04e4bbd6a30b9d7e0cbf301e3671"
 
   url "https://github.com/escottalexander/gesture-control/releases/download/v#{version}/Gesture-Control-#{version}-macos.zip"
   name "Gesture Control"
