@@ -1,12 +1,13 @@
 cask "gesture-control" do
-  version "0.7.0"
-  sha256 "d62f10e69b8401653933f129fdd9f899c3debeb2cc8adf3aabd1df55115595a7"
+  version "0.8.0"
+  sha256 "55e72890acfedb42066833fd59462bc4db4afb681faa00b5464d3dd2a92268b8"
 
   url "https://github.com/escottalexander/gesture-control/releases/download/v#{version}/Gesture-Control-#{version}-macos.zip"
   name "Gesture Control"
   desc "Hand and face gestures for any app, from your webcam"
   homepage "https://github.com/escottalexander/gesture-control"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
